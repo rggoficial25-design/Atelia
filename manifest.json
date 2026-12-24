@@ -1,0 +1,28 @@
+{
+  "background_color": "#ffffff",
+  "description": "Tu armario digital privado.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Atelia",
+  "orientation": "natural",
+  "scope": "/",
+  "short_name": "Atelia",
+  "start_url": "/",
+  "theme_color": "#191817",
+  "icons": [
+    {
+      "src": "https://daffy-dart-w5w73.drophtml.run/icon.svg",
+      "type": "image/svg+xml",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "1810375",
+  "lang": "es"
+}
