@@ -1,0 +1,20 @@
+{
+  "name": "Atelia",
+  "short_name": "Atelia",
+  "description": "Tu armario digital privado.",
+  "start_url": "/Atelia/",
+  "scope": "/Atelia/",
+  "display": "standalone",
+  "orientation": "natural",
+  "background_color": "#ffffff",
+  "theme_color": "#191817",
+  "lang": "es",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "https://rggoficial25-design.github.io/Atelia/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
