@@ -1,0 +1,19 @@
+{
+  "name": "ATELIA · Estudio personal de estilo",
+  "short_name": "ATELIA",
+  "description": "Tu armario digital privado, estudio cromático y archivo de outfits.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#191817",
+  "theme_color": "#191817",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
